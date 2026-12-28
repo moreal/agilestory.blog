@@ -26,5 +26,16 @@
     "typescript": "^5.9.0",
     "vite": "^7.0.0",
     "vitest": "^5.0.0"
+  },
+  "resolutions": {
+    "astro/esbuild": "^0.28.1",
+    "astro/sharp": "^0.35.5",
+    "css-select": "^7.0.0",
+    "css-what": "^8.1.0",
+    "domutils": "^4.0.2",
+    "node-gyp/tar": "^8.0.0",
+    "parse5": "^8.1.1",
+    "svgo/css-select": "^7.0.0",
+    "svgo/css-what": "^8.1.0"
   }
 }
